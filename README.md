@@ -16,3 +16,4 @@
    - `DOCKERHUB_USERNAME` (ชื่อ Username ของ Docker Hub)
    - `DOCKERHUB_TOKEN` (Access Token ที่สร้างไว้)
 3. สั่ง `git push` (หรือกด Re-run jobs ในแท็บ Actions) Job `docker-build-push` จะสร้าง Image จาก `Dockerfile` และ Push แท็ก `:stable` พร้อมรหัส Commit 7 หลักขึ้น Docker Hub อัตโนมัติ (หากยังไม่ใส่ Secrets งานจะไม่พังแต่จะแจ้งเตือนข้ามขั้นตอนนี้ให้)
+ 
